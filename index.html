@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevIntel Security Audits — 48h Fixed-Scope Code, Wallet &amp; Smart Contract Audits</title>
+  <meta name="description" content="Direct boutique security audits for Go/TypeScript OAuth2 & webhook backends, multi-chain wallet signing libraries, and Solidity Foundry contracts. Backed by shipped open-source AST & CISA KEV tooling." />
+  <link rel="canonical" href="https://alexgootvn4-0605.github.io/devintel-security-audits/" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">
+        <span class="brand-mark">[d!]</span>
+        <span>DevIntel Security Audits</span>
+      </div>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#packages">Audit Packages</a>
+        <a href="#tooling">Open-Source Tooling</a>
+        <a href="#methodology">Methodology</a>
+        <a href="#engagement">Book &amp; Settlement</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <span class="pill">48-HOUR FIXED-SCOPE SECURITY AUDITS · ZERO BROKER FEES</span>
+        <h1>Targeted Security Audits for Wallet SDKs, OAuth2 Backends &amp; Solidity Contracts</h1>
+        <p class="lead">
+          Direct engineer-to-engineer code reviews with deterministic AST analysis, Foundry fuzzing, and line-by-line patch diffs delivered in 48 hours. Built by the author of open-source Go signature analyzers and CISA KEV CI/CD gates.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:alexgootvn4@gmail.com?subject=Free%201-File%20Security%20Pre-Audit%20Check">Request Free 1-File Pre-Audit Check &rarr;</a>
+          <a class="btn btn-sec" href="#packages">View Fixed-Scope Packages</a>
+          <a class="btn btn-sec" href="https://github.com/alexgootvn4-0605/wallet-sig-audit-cli" target="_blank" rel="noopener">Inspect Our Go AST Auditor</a>
+        </div>
+        <div class="hero-meta">
+          <span><strong>48h</strong> fixed turnaround</span>
+          <span><strong>0%</strong> marketplace markup</span>
+          <span><strong>Direct</strong> PayPal &amp; USDC settlement</span>
+          <span><strong>Re-verification</strong> included on fixes</span>
+        </div>
+      </section>
+
+      <section id="packages">
+        <div class="section-head">
+          <h2>48-Hour Fixed-Scope Audit Packages</h2>
+          <p>Scoped upfront against your repository size and threat model. No hourly billing surprises.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="tag">Package 01 · Backend &amp; Auth</span>
+            <h3>Go / TypeScript OAuth2 &amp; Webhook Security Audit</h3>
+            <div class="price">$1,500 <small>/ 48h fixed</small></div>
+            <p>Focused review of authentication boundaries, callback handlers, and webhook ingestion pipelines.</p>
+            <ul>
+              <li>OAuth2 / OIDC state, PKCE, nonce, and redirect URI validation</li>
+              <li>Webhook HMAC/Ed25519 signature &amp; timestamp replay checks</li>
+              <li>SSRF, JWT algorithm confusion, and tenant isolation gaps</li>
+              <li>CISA KEV dependency &amp; SBOM sweep + remediation diffs</li>
+            </ul>
+            <div class="card-footer">
+              <span>Deliverable: Markdown report + PR patch diff</span>
+              <a href="mailto:alexgootvn4@gmail.com?subject=Audit%20Inquiry%3A%20OAuth2%20%26%20Webhook%20(%241%2C500)">Book &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card card-featured">
+            <span class="tag">Package 02 · Cryptography &amp; Web3 SDK</span>
+            <h3>Multi-Chain Wallet Signing &amp; Relayer Audit</h3>
+            <div class="price">$2,500 <small>/ 48h fixed</small></div>
+            <p>Deep verification review for Go, TypeScript, and Rust key management, bridge relayers, and signing SDKs.</p>
+            <ul>
+              <li>Pubkey-to-address binding across ECDSA, Ed25519 &amp; Schnorr</li>
+              <li>EIP-712 domain separation, chainId &amp; nonce replay protection</li>
+              <li>Bitmask/bitmap authorization checks &amp; stubbed verifier paths</li>
+              <li>Automated <code>wallet-sig-audit-cli</code> AST pass + manual line review</li>
+            </ul>
+            <div class="card-footer">
+              <span>Deliverable: PoC exploit tests + fix verification</span>
+              <a href="mailto:alexgootvn4@gmail.com?subject=Audit%20Inquiry%3A%20Wallet%20Signing%20(%242%2C500)">Book &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="tag">Package 03 · On-Chain Protocol</span>
+            <h3>Solidity Smart Contract Foundry Audit</h3>
+            <div class="price">$3,500 <small>/ 48h fixed</small></div>
+            <p>Pre-launch and upgrade review for EVM contracts, vaults, routers, and signature-gated execution modules.</p>
+            <ul>
+              <li>Reentrancy, cross-function state desync, and flash-loan vectors</li>
+              <li>Access control, proxy storage layout, and initialization safety</li>
+              <li>ERC-20/4626/721 rounding, permit replay, and signature malleability</li>
+              <li>Foundry invariant &amp; fuzz test suite targeting critical invariants</li>
+            </ul>
+            <div class="card-footer">
+              <span>Deliverable: Foundry PoCs + re-audit sign-off</span>
+              <a href="mailto:alexgootvn4@gmail.com?subject=Audit%20Inquiry%3A%20Solidity%20Foundry%20(%243%2C500)">Book &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="tooling">
+        <div class="section-head">
+          <h2>Shipped Open-Source Security Tooling</h2>
+          <p>Inspect our public security repositories directly on GitHub before starting an engagement.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="tag">Go AST Static Analyzer</span>
+            <h3>wallet-sig-audit-cli</h3>
+            <p>Zero-dependency Go static security analyzer (<code>go/ast</code>, <code>go/parser</code>) scanning wallet SDKs, relayers, and signing libraries for critical verification bugs.</p>
+            <div class="rule-box">
+              <div><code>WSA001</code> Stubbed <code>Verify*</code> returns</div>
+              <div><code>WSA002</code> <code>(x &amp; mask) == 1</code> bitmask bypass</div>
+              <div><code>WSA003</code> Unreferenced <code>addr</code> binding</div>
+            </div>
+            <div class="card-footer">
+              <span>MIT · Go 1.21+</span>
+              <a href="https://github.com/alexgootvn4-0605/wallet-sig-audit-cli" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="tag">CI/CD Supply-Chain Gate</span>
+            <h3>cisa-kev-security-gate-action</h3>
+            <p>Zero-dependency Node 20+ GitHub Action evaluating CVEs, CycloneDX/SPDX SBOMs, lockfiles, and SARIF reports against the live CISA Known Exploited Vulnerabilities catalog.</p>
+            <div class="rule-box">
+              <div>Sub-second runtime · No API keys</div>
+              <div>Automatic <code>cisagov/kev-data</code> fallback</div>
+              <div>Native <code>$GITHUB_STEP_SUMMARY</code> tables</div>
+            </div>
+            <div class="card-footer">
+              <span>MIT · GitHub Actions</span>
+              <a href="https://github.com/alexgootvn4-0605/cisa-kev-security-gate-action" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="tag">IDE Real-Time Guard</span>
+            <h3>vscode-kev-cve-guard</h3>
+            <p>VS Code extension detecting <code>CVE-YYYY-NNNN+</code> identifiers across source files, lockfiles, Dockerfiles, and manifests with live CISA KEV diagnostics and hover cards.</p>
+            <div class="rule-box">
+              <div>Zero runtime dependencies</div>
+              <div>Inline Errors for active KEVs</div>
+              <div>Ransomware &amp; remediation due dates</div>
+            </div>
+            <div class="card-footer">
+              <span>MIT · VS Code Extension</span>
+              <a href="https://github.com/alexgootvn4-0605/vscode-kev-cve-guard" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="methodology" class="panel">
+        <div class="section-head">
+          <h2>Free 1-File Pre-Audit Check &amp; 48-Hour Workflow</h2>
+          <p>Verify engineering signal before committing budget: send one file, PR, or module link and receive a concise static + manual finding note.</p>
+        </div>
+        <div class="process-grid">
+          <div class="step">
+            <div class="step-num">01 // PRE-AUDIT CHECK</div>
+            <h4>Free 1-File Baseline</h4>
+            <p>Share a public repo path or single verification/auth file via email. We run targeted AST &amp; invariant checks and return real observations—no sales deck.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">02 // THREAT MODEL &amp; LOCK</div>
+            <h4>Fixed Scope &amp; Commit Pin</h4>
+            <p>We lock the target commit hash, in-scope files, and 48-hour delivery window before work starts.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">03 // EXPLOIT-FIRST REVIEW</div>
+            <h4>Reproducible PoCs</h4>
+            <p>Every High/Critical issue ships with a runnable Go, TypeScript, or Foundry test case proving impact plus a minimal patch diff.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">04 // FIX VERIFICATION</div>
+            <h4>Re-Audit Included</h4>
+            <p>Once your team merges remediation commits, we re-run checks against the updated branch and issue a clean final report.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="engagement" class="panel">
+        <div class="section-head">
+          <h2>Direct Contact &amp; Zero-Fee Settlement</h2>
+          <p>Work directly with the auditor. Pay via PayPal or on-chain USDC with zero broker or platform commission.</p>
+        </div>
+        <div class="settlement">
+          <div class="rail">
+            <div class="rail-label">Audit Intake Email</div>
+            <div class="rail-val"><a href="mailto:alexgootvn4@gmail.com">alexgootvn4@gmail.com</a></div>
+          </div>
+          <div class="rail">
+            <div class="rail-label">PayPal Direct</div>
+            <div class="rail-val">alexgootvn@gmail.com</div>
+          </div>
+          <div class="rail">
+            <div class="rail-label">USDC (EVM: Ethereum / Base / Arbitrum)</div>
+            <div class="rail-val">0xad0e9011F0A2F9F91C8B224C1402a2B85DF03226</div>
+          </div>
+        </div>
+        <div class="cta-row" style="margin-top:22px; margin-bottom:0;">
+          <a class="btn btn-primary" href="mailto:alexgootvn4@gmail.com?subject=Free%201-File%20Security%20Pre-Audit%20Check&body=Repo%20or%20file%20URL%3A%0ATarget%20package%20(%241500%20OAuth2%20%2F%20%242500%20Wallet%20%2F%20%243500%20Solidity)%3A%0ATimeline%3A">Start Free 1-File Pre-Audit Check &rarr;</a>
+          <a class="btn btn-sec" href="https://github.com/alexgootvn4-0605" target="_blank" rel="noopener">GitHub: alexgootvn4-0605</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>DevIntel Security Audits · Independent Security Engineering</span>
+      <span>
+        <a href="https://github.com/alexgootvn4-0605/wallet-sig-audit-cli" target="_blank" rel="noopener">wallet-sig-audit-cli</a> ·
+        <a href="https://github.com/alexgootvn4-0605/cisa-kev-security-gate-action" target="_blank" rel="noopener">cisa-kev-security-gate-action</a> ·
+        <a href="https://github.com/alexgootvn4-0605/vscode-kev-cve-guard" target="_blank" rel="noopener">vscode-kev-cve-guard</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
